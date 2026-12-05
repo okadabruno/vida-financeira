@@ -6,6 +6,19 @@
   <meta name="theme-color" content="#102b47">
   <meta name="description" content="Organize receitas, despesas, cartões, contas, investimentos, metas e patrimônio em uma planilha Excel. Conheça as versões gratuita e Premium do Vida Financeira.">
   <title>Vida Financeira | Organização financeira em Excel</title>
+  <link rel="canonical" href="https://okadabruno.github.io/vida-financeira/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23102b47'/%3E%3Cpath d='M18 46 46 18M26 18h20v20' stroke='%23f1c75b' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <!-- Prévia ao compartilhar o link (WhatsApp, Facebook etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Vida Financeira">
+  <meta property="og:title" content="Vida Financeira | Planilha de organização financeira em Excel">
+  <meta property="og:description" content="Receitas, despesas, cartões e parcelas, investimentos, metas e patrimônio em uma única planilha. Comece grátis.">
+  <meta property="og:url" content="https://okadabruno.github.io/vida-financeira/">
+  <meta property="og:image" content="https://okadabruno.github.io/vida-financeira/assets/demo_dashboard.png">
+  <meta property="og:image:width" content="1527">
+  <meta property="og:image:height" content="847">
+  <meta name="twitter:card" content="summary_large_image">
   <style>
     :root {
       color-scheme: light;
@@ -141,7 +154,7 @@
     /* Screenshots */
     .demo-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
     .demo-card { overflow: hidden; border: 1px solid var(--line); border-radius: 17px; background: #fff; box-shadow: 0 8px 24px rgba(16,43,71,.055); }
-    .demo-card img { display: block; width: 100%; height: auto; background: #eef2f6; }
+    .demo-card img { display: block; width: 100%; height: auto; background: #fff; border-bottom: 1px solid var(--line); }
     .demo-caption { padding: 17px 19px 19px; }
     .demo-caption h3 { margin: 0 0 4px; font-size: 17px; }
     .demo-caption p { margin: 0; color: var(--muted); font-size: 13px; }
@@ -174,6 +187,9 @@
     .requirements { max-width: 600px; margin: 25px auto 0; padding: 16px 18px; border: 1px solid #e7ebef; border-radius: 12px; background: var(--surface-soft); color: #536173; font-size: 12px; line-height: 1.55; text-align: left; }
     .requirements strong { color: var(--ink); }
     .license-note { margin: 15px auto 0; color: var(--muted); font-size: 11px; }
+    .guarantee { display: flex; align-items: center; gap: 12px; max-width: 540px; margin: 18px auto 0; padding: 13px 16px; border: 1px solid #d7e8de; border-radius: 12px; background: var(--green-soft); color: #33503f; font-size: 13px; line-height: 1.45; text-align: left; }
+    .guarantee strong { color: var(--green-ink); }
+    .guarantee-icon { flex: 0 0 auto; font-size: 24px; }
 
     /* FAQ and footer */
     .faq { max-width: 850px; margin: 0 auto; }
@@ -465,7 +481,6 @@
             </tbody>
           </table>
         </div>
-        <p class="table-note">A disponibilidade de recursos varia conforme a versão escolhida.</p>
       </div>
     </section>
 
@@ -487,7 +502,7 @@
           <span class="eyebrow eyebrow-light">Oferta Premium</span>
           <h2>Tenha uma visão mais completa das suas finanças</h2>
           <div class="price">R$ 29,90</div>
-          <div class="payment-note">Pagamento único • Sem mensalidade</div>
+          <div class="payment-note">Pagamento único • Sem mensalidade • Pix, cartão ou boleto</div>
           <ul class="offer-list">
             <li>Versão Premium completa</li>
             <li>Cartões e compras parceladas</li>
@@ -498,6 +513,10 @@
             <li>Histórico patrimonial</li>
           </ul>
           <a class="btn" href="https://sun.eduzz.com/E0DK6PZD91" target="_blank" rel="noopener noreferrer">QUERO A PREMIUM POR R$ 29,90</a>
+          <div class="guarantee">
+            <span class="guarantee-icon" aria-hidden="true">🛡️</span>
+            <span><strong>Garantia de 7 dias.</strong> Se a planilha não for o que você esperava, peça o reembolso em até 7 dias após a compra e devolvemos 100% do valor.</span>
+          </div>
           <div class="requirements">
   <strong>O QUE VOCÊ RECEBE APÓS A COMPRA:</strong><br>
 
@@ -535,13 +554,14 @@
         </div>
         <div class="faq">
           <details><summary>Preciso saber Excel?</summary><p>Não é necessário ser especialista. A planilha possui instruções para orientar o preenchimento. É recomendável ter conhecimentos básicos de utilização do Excel.</p></details>
-          <details><summary>Existe mensalidade?</summary><p>Não. A versão Premium é apresentada como compra única, sem mensalidade.</p></details>
+          <details><summary>Existe mensalidade?</summary><p>Não. Você paga R$ 29,90 uma única vez e a planilha é sua, sem mensalidade.</p></details>
           <details><summary>Posso personalizar categorias e contas?</summary><p>Sim. A versão Premium possui uma aba Configurações para ajustar categorias, contas e cartões.</p></details>
-          <details><summary>Funciona no celular ou no Excel para a Web?</summary><p>A versão Premium utiliza macros VBA para algumas automações. As macros não são executadas no Excel para a Web nem nos aplicativos móveis. Para aproveitar esses recursos, utilize o aplicativo de desktop do Excel em um computador.</p></details>
-          <details><summary>Preciso habilitar macros?</summary><p>Sim, para utilizar as automações da aba Recorrências. Habilite macros somente em arquivos cuja origem você confirmou e nos quais confia. Não é recomendado habilitar todas as macros do Excel indiscriminadamente.</p></details>
-          <details><summary>O que recebo após a compra?</summary><p>Você receberá um arquivo Excel habilitado para macros (.xlsm), com os recursos da versão Premium, para utilizar no Excel instalado no computador.</p></details>
-          <details><summary>A planilha importa dados do banco automaticamente?</summary><p>Não. Receitas, despesas, saldos, contas, cartões e investimentos devem ser cadastrados e atualizados pelo próprio usuário.</p></details>
-          <details><summary>Qual versão do Excel é necessária?</summary><p>Recomendamos utilizar o Microsoft Excel instalado em um computador com Windows. A compatibilidade com outras versões e sistemas deve ser confirmada antes da compra; não anunciamos aqui compatibilidade específica ainda não validada.</p></details>
+          <details><summary>O que recebo após a compra?</summary><p>Um pacote ZIP com duas versões da Premium — uma com macros (.xlsm) e outra sem macros (.xlsx) — e as instruções de uso. Você escolhe a que preferir.</p></details>
+          <details><summary>Preciso habilitar macros?</summary><p>Só se você escolher a versão com macros, que automatiza o preenchimento da aba Recorrências. A versão sem macros funciona sem habilitar nada, com esses campos preenchidos manualmente.</p></details>
+          <details><summary>Qual versão do Excel é necessária?</summary><p>Recomendamos o Microsoft Excel para Windows (Microsoft 365 ou versões recentes). A planilha usa apenas fórmulas padrão do Excel, sem complementos.</p></details>
+          <details><summary>Funciona no celular ou no Excel para a Web?</summary><p>A planilha foi feita para o Excel no computador, onde você tem a melhor experiência. As macros não funcionam no Excel para a Web nem no celular; nesses casos, use a versão sem macros sabendo que a navegação pode ser mais limitada.</p></details>
+          <details><summary>A planilha importa dados do banco automaticamente?</summary><p>Não. Receitas, despesas, saldos, contas, cartões e investimentos são cadastrados por você — assim seus dados bancários nunca saem do seu computador.</p></details>
+          <details><summary>E se eu não gostar?</summary><p>Você tem garantia de 7 dias: se a planilha não atender ao que você esperava, solicite o reembolso pela plataforma de pagamento em até 7 dias após a compra.</p></details>
         </div>
       </div>
     </section>
@@ -550,7 +570,7 @@
       <div class="container">
         <h2>Comece a organizar sua vida financeira</h2>
         <p>Tenha seus registros, cartões, investimentos, metas e patrimônio organizados em uma única planilha.</p>
-        <a class="btn" href="https://sun.eduzz.com/E0DK6PZD91" target="_blank" rel="noopener noreferrer">CONHECER A VERSÃO PREMIUM</a>
+        <a class="btn" href="https://sun.eduzz.com/E0DK6PZD91" target="_blank" rel="noopener noreferrer">QUERO A PREMIUM POR R$ 29,90</a>
       </div>
     </section>
   </main>
